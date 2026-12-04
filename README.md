@@ -6,7 +6,7 @@
 
 Інструменти: PostgreSQL, Power BI (Power Query, DAX), Tableau Public.
 
-Дашборд у Tableau Public: посилання з'явиться після публікації.
+Дашборд у Tableau Public: [Olist E-commerce Dashboard](https://public.tableau.com/app/profile/kateryna.shatunova/viz/OlistE-commerceDashboard_17963924901930/Sales)
 
 ## Що показує дашборд
 
