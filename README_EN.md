@@ -6,7 +6,7 @@ A two-page dashboard on data from Olist, a Brazilian marketplace, covering Janua
 
 Tools: PostgreSQL, Power BI (Power Query, DAX), Tableau Public.
 
-Tableau Public dashboard: link coming after publication.
+Tableau Public dashboard: [Olist E-commerce Dashboard](https://public.tableau.com/app/profile/kateryna.shatunova/viz/OlistE-commerceDashboard_17963924901930/Sales)
 
 ## What the dashboard shows
 
